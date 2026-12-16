@@ -1597,6 +1597,24 @@
                 font-size: 15px;
             }
         }
+
+        /* ---- Slides embedded from the Pears Challenge deck (pears/index.html) ---- */
+        section.pears-section {
+            padding: 0 !important;
+            height: 100vh !important;
+            min-height: 0 !important;
+        }
+
+        .pears-frame {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+            background: transparent;
+            z-index: 2;
+        }
     </style>
 </head>
 
@@ -2659,58 +2677,25 @@
             <div class="agent-watermark"><img src="images/logo.png" alt="iNua Technologies"></div>
         </div>
     </section>
-    <!-- SLIDE 11: Channels -->
-    <section class="cards-section" style="position: relative;">
+    <!-- SLIDE: One team of experts, one conversation (from the Pears Challenge deck, pears/index.html) -->
+    <section class="pears-section">
         <img src="images/logo.png" alt="iNua" class="slide-logo">
         <div class="landscape-bg"></div>
-        <div class="content-container" style="position: relative; z-index: 2;">
-            <h2>Reach people through the channels they already use.</h2>
-            <div class="channels-cards" style="margin-top: 50px;">
-                <div class="channel-card">
-                    <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56"
-                            viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
-                        </svg></div>
-                    <h4>Phone Calls</h4>
-                    <p>Inbound and outbound voice conversations in local languages. No smartphone required.</p>
-                </div>
-                <div class="channel-card">
-                    <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56"
-                            viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM7 9h2v2H7zm4 0h2v2h-2zm4 0h2v2h-2z" />
-                        </svg></div>
-                    <h4>SMS</h4>
-                    <p>Low-data text engagement for alerts, reminders, and quick answers.</p>
-                </div>
-                <div class="channel-card">
-                    <div class="card-icon"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56"
-                            viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M16.75 13.96c.25.13.41.2.46.3.06.11.04.61-.21 1.18-.2.56-1.24 1.1-1.7 1.12-.46.02-.47.36-2.96-.73-2.49-1.09-3.99-3.75-4.11-3.92-.12-.17-.96-1.38-.92-2.61.04-1.24.69-1.82.95-2.07.25-.25.54-.31.71-.31h.53c.17 0 .39-.03.61.46.22.49.74 1.81.81 1.94.07.13.11.28.02.45-.09.17-.14.27-.27.42l-.39.47c-.12.14-.26.29-.11.57.14.27.64 1.11 1.38 1.81.95.89 1.74 1.17 1.98 1.3.25.13.39.11.54-.07.14-.18.62-.72.78-.97.17-.24.33-.2.56-.12.23.08 1.47.69 1.72.82z" />
-                            <path
-                                d="M12 2C6.48 2 2 6.48 2 12c0 1.77.47 3.44 1.29 4.88L2 22l5.23-1.25C8.67 21.54 10.29 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18c-1.55 0-3.01-.42-4.25-1.16l-.3-.18-3.12.75.78-3.01-.2-.32C4.29 14.93 3.87 13.51 3.87 12c0-4.48 3.65-8.13 8.13-8.13S20.13 7.52 20.13 12 16.48 20 12 20z" />
-                        </svg></div>
-                    <h4>WhatsApp</h4>
-                    <p>Rich conversational support with images, voice notes, and structured flows.</p>
-                </div>
-            </div>
-        </div>
+        <iframe class="pears-frame" src="pears/index.html?slide=s-tech" title="One team of experts, one conversation" loading="eager"></iframe>
     </section>
 
-    <!-- SLIDE: Dashboard -->
-    <section style="position: relative;">
+    <!-- SLIDE: People, channels and outreach (from the Pears Challenge deck, pears/index.html) -->
+    <section class="pears-section">
         <img src="images/logo.png" alt="iNua" class="slide-logo">
         <div class="landscape-bg"></div>
-        <div class="content-container" style="position: relative; z-index: 2;">
-            <h2 style="font-size: 44px; margin-bottom: 16px;">See every conversation, need, opportunity, and escalation.
-            </h2>
-            <p style="font-size: 20px; color: var(--text-color); max-width: 750px; margin: 0 auto 40px;">A shared
-                dashboard gives teams visibility across every expert and every population they serve.</p>
-            <img src="images/dashboard-laptop.png" alt="iNua Technologies Insights Dashboard"
-                style="max-width: 900px; width: 100%; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.12);">
-        </div>
+        <iframe class="pears-frame" src="pears/index.html?slide=s-reach" title="People, channels and outreach" loading="eager"></iframe>
+    </section>
+
+    <!-- SLIDE: Dashboard (from the Pears Challenge deck, pears/index.html) -->
+    <section class="pears-section">
+        <img src="images/logo.png" alt="iNua" class="slide-logo">
+        <div class="landscape-bg"></div>
+        <iframe class="pears-frame" src="pears/index.html?slide=s-dash" title="Dashboard" loading="eager"></iframe>
     </section>
 
     <!-- SLIDE 11: Use Cases -->
@@ -2949,34 +2934,71 @@
             }
         })();
 
-        // Navigation: spacebar and click to advance
+        // Navigation: spacebar and click to advance.
+        // Slides embedded from the Pears deck (iframes) step through their own reveals first;
+        // they post 'done-next' / 'done-prev' when the parent should move on.
         (function () {
-            function getNextSection() {
-                const sections = Array.from(document.querySelectorAll('section'));
-                const scrollY = window.scrollY || window.pageYOffset;
-                for (let i = 0; i < sections.length; i++) {
-                    if (sections[i].offsetTop > scrollY + 10) {
-                        return sections[i];
-                    }
-                }
-                return null;
+            const sections = () => Array.from(document.querySelectorAll('section'));
+            function currentIndex() {
+                const y = window.scrollY || window.pageYOffset;
+                const list = sections();
+                let idx = 0;
+                list.forEach((s, i) => { if (s.offsetTop <= y + 10) idx = i; });
+                return idx;
             }
+            function getNextSection() {
+                const list = sections();
+                return list[currentIndex() + 1] || null;
+            }
+            function getPrevSection() {
+                const list = sections();
+                const i = currentIndex();
+                return i > 0 ? list[i - 1] : null;
+            }
+            function frameOf(sec) { return sec ? sec.querySelector('.pears-frame') : null; }
+            function goNext() {
+                const f = frameOf(sections()[currentIndex()]);
+                if (f) { f.contentWindow.postMessage({ pears: 'next' }, '*'); return; }
+                const next = getNextSection();
+                if (next) next.scrollIntoView({ behavior: 'smooth' });
+            }
+
+            window.addEventListener('message', function (e) {
+                const a = e.data && e.data.pears;
+                if (a === 'done-next') {
+                    const next = getNextSection();
+                    if (next) next.scrollIntoView({ behavior: 'smooth' });
+                } else if (a === 'done-prev') {
+                    const prev = getPrevSection();
+                    if (prev) prev.scrollIntoView({ behavior: 'smooth' });
+                } else return;
+                if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
+            });
+
+            // Replay an embedded slide's entrance each time it scrolls into view
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(en => {
+                    if (en.isIntersecting) {
+                        const f = frameOf(en.target);
+                        if (f && f.contentWindow) f.contentWindow.postMessage({ pears: 'enter' }, '*');
+                    }
+                });
+            }, { threshold: 0.6 });
+            document.querySelectorAll('section.pears-section').forEach(s => io.observe(s));
 
             document.addEventListener('keydown', function (e) {
                 if (e.code === 'Space' || e.key === ' ') {
                     const tag = document.activeElement.tagName.toLowerCase();
                     if (['input', 'textarea', 'select', 'button'].includes(tag)) return;
                     e.preventDefault();
-                    const next = getNextSection();
-                    if (next) next.scrollIntoView({ behavior: 'smooth' });
+                    goNext();
                 }
             });
 
             document.addEventListener('click', function (e) {
                 if (e.target.closest('a, button, input, select, textarea, .agents-carousel-wrapper')) return;
                 if (window.getSelection().toString().length > 0) return;
-                const next = getNextSection();
-                if (next) next.scrollIntoView({ behavior: 'smooth' });
+                goNext();
             });
         })();
     </script>
